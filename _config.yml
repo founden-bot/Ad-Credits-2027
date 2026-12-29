@@ -1,0 +1,14 @@
+title: Ad Credits for New Advertisers 2027
+description: "Free ad credit for new advertisers in 2027: Google Ads, Microsoft, LinkedIn, Reddit, TikTok, X, Snapchat, Amazon and ChatGPT Ads, with what you must spend and who qualifies."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /Ad-Credits-2027
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - update.py
