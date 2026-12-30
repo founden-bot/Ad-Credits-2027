@@ -5,7 +5,7 @@ description: "Apple Ads: One-time $150 USD promotional credit. Who qualifies, ho
 
 # Apple Ads credit for new advertisers, 2027
 
-**Checked Dec 29, 2026.**
+**Checked Dec 30, 2026.**
 
 [All ad credits](../README.md)
 
@@ -23,13 +23,13 @@ description: "Apple Ads: One-time $150 USD promotional credit. Who qualifies, ho
 
 ## Does Apple Ads give new advertisers a free credit?
 
-Yes, for ads on the App Store. When you first set up an Apple Ads account, Apple says "we automatically give you a $100 (U.S.) credit to try it for free", and it shows at the top of the Billing page once you add a payment method. [Apple Ads: how to get it](https://startupperks.co/programs/apple-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) (checked Dec 29, 2026).
+Yes, for ads on the App Store. When you first set up an Apple Ads account, Apple says "we automatically give you a $100 (U.S.) credit to try it for free", and it shows at the top of the Billing page once you add a payment method. [Apple Ads: how to get it](https://startupperks.co/programs/apple-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) (checked Dec 30, 2026).
 
 ## Who qualifies for the Apple Ads promo credit?
 
-App developers. Apple's help page says the one-time new account credit is for a "developer and registered account holder on App Store Connect" with "at least one app available for sale on the App Store" in a country or region where Apple Ads runs, and you must link your Apple Ads account to App Store Connect to receive it. [Apple Ads: how to get it](https://startupperks.co/programs/apple-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) (checked Dec 29, 2026).
+App developers. Apple's help page says the one-time new account credit is for a "developer and registered account holder on App Store Connect" with "at least one app available for sale on the App Store" in a country or region where Apple Ads runs, and you must link your Apple Ads account to App Store Connect to receive it. [Apple Ads: how to get it](https://startupperks.co/programs/apple-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) (checked Dec 30, 2026).
 
 ## Is there an Apple Ads promo code or coupon?
 
-Apple's help page describes no code to enter: the credit is given automatically to eligible new accounts, and you check it on the Billing page. Apple's promo credit terms say offers are "non-transferable, not for resale" and cannot be redeemed for cash or other value. [Apple Ads: how to get it](https://startupperks.co/programs/apple-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) (checked Dec 29, 2026).
+Apple's help page describes no code to enter: the credit is given automatically to eligible new accounts, and you check it on the Billing page. Apple's promo credit terms say offers are "non-transferable, not for resale" and cannot be redeemed for cash or other value. [Apple Ads: how to get it](https://startupperks.co/programs/apple-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) (checked Dec 30, 2026).
 

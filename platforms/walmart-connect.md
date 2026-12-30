@@ -5,7 +5,7 @@ description: "Walmart Connect: $500 in Walmart Connect ad credits. Who qualifies
 
 # Walmart Connect credit for new advertisers, 2027
 
-**Checked Dec 29, 2026.**
+**Checked Dec 30, 2026.**
 
 [All ad credits](../README.md)
 
