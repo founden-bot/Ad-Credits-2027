@@ -17,7 +17,7 @@
    "conditions": "Organizations that have not launched a campaign with Roku Ads Manager on any ad account, with an account in good standing and a valid payment method. Each campaign needs a lifetime budget of at least $500 and a video ad in English. One ad credit can be active at a time, and a code cannot be changed once applied.",
    "lasts": "Each code works once. 30 days to reach the spend, then 30 days to use the credit. No end date stated.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/roku-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list"
   },
   {
@@ -84,7 +84,7 @@
    "conditions": "First-time Walmart Marketplace sellers who started selling after February 1, 2026 and have not advertised with Walmart Connect. The Ad Center account must be in good standing, with at least one item scoring 80 or more for Offer Listing Quality and at least one item with fast shipping (3 days or less) or Walmart Fulfillment Services.",
    "lasts": "Use the credit within 28 days of your first qualifying ad spend or by January 31, 2027, whichever is sooner.",
    "ends_on": "2027-01-31",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/walmart-connect-new-seller-ad-credit?utm_source=github&utm_medium=ad-credits-list"
   },
   {
@@ -117,7 +117,7 @@
    "conditions": "Sign up your organization for Apple Business, add a valid credit card as your ads payment method and start an ads on Maps campaign. Agencies and advertisers paying by line of credit are not eligible, and only businesses in the United States and Canada can run ads on Apple Maps. Apple may modify or end the offer at any time.",
    "lasts": "One-time sign-up credit. Apple states no expiry date; unused credit rolls over for future ads on Maps spend.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/apple-maps-ads-sign-up-credit?utm_source=github&utm_medium=ad-credits-list"
   },
   {
@@ -152,7 +152,7 @@
    "conditions": "New and existing paid ChatGPT Business workspaces with a billing address in the United States, the United Kingdom, Germany or France. Only the workspace owner can claim. One ad account per workspace, and an ad account with an active sign-up promotion cannot be linked until that promotion ends.",
    "lasts": "Runs through January 31, 2027, while supplies last. Each monthly credit expires 30 days after it is issued.",
    "ends_on": "2027-01-31",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/chatgpt-business-monthly-ad-credits?utm_source=github&utm_medium=ad-credits-list"
   },
   {
@@ -169,6 +169,21 @@
    "ends_on": "2026-12-31",
    "checked": "2026-12-23",
    "url": "https://startupperks.co/programs/chatgpt-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list"
+  },
+  {
+   "company": "FindFiles.net",
+   "program": "FindFiles.net Free Advertising Pilot",
+   "offer": "1 free week of search ads",
+   "offer_self_funded": null,
+   "who": "Any new customer",
+   "needs_backing": false,
+   "category": "Marketing & Sales",
+   "countries": [],
+   "conditions": "Open to startups and independent makers. Up to three ads run each week and each submission is reviewed by FindFiles.net before booking confirmation.",
+   "lasts": "1 week (Monday to Sunday, Berlin time) during the free pilot.",
+   "ends_on": null,
+   "checked": "2026-12-31",
+   "url": "https://startupperks.co/programs/findfiles-net-free-advertising-pilot?utm_source=github&utm_medium=ad-credits-list"
   },
   {
    "company": "Google Ads",
@@ -216,7 +231,7 @@
    "conditions": "A valid payment method on file and one active promotion per ads account. Some offers are for new advertisers only and some are limited by country or currency; Reddit does not publish the number of days you have to reach the spend.",
    "lasts": "The expiry date is shown on your ads account's billing page.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-24",
    "url": "https://startupperks.co/programs/reddit-ads-credit-offer?utm_source=github&utm_medium=ad-credits-list"
   },
   {

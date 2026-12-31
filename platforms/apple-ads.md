@@ -5,7 +5,7 @@ description: "Apple Ads: One-time $150 USD promotional credit. Who qualifies, ho
 
 # Apple Ads credit for new advertisers, 2027
 
-**Checked Dec 30, 2026.**
+**Checked Dec 31, 2026.**
 
 [All ad credits](../README.md)
 
