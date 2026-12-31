@@ -2,7 +2,7 @@
 
 Ad platforms give new advertisers credit to start with, nearly always after you spend some money of your own first. This is what each of them offers now, who qualifies and when the credit runs out.
 
-**15 offers from 14 platforms open now. Updated Dec 30, 2026.**
+**15 offers from 14 platforms open now. Updated Dec 31, 2026.**
 
 [StartupPerks](https://startupperks.co/?utm_source=github&utm_medium=ad-credits-list) reads the companies' own pages and keeps the day of each reading. This list is written again from it twice a day: an offer that ends leaves the list.
 
@@ -18,7 +18,7 @@ By platform: [Roku Ads](platforms/roku-ads.md), [Amazon Ads](platforms/amazon-ad
 | [Amazon Ads](https://startupperks.co/programs/amazon-ads-new-seller-credit?utm_source=github&utm_medium=ad-credits-list) | $50, $200, or $1,000 in Ad Credits depending on spend | United States, Canada, United Kingdom, Germany and 15 more | Ad credits are valid for 30 days after you receive them. | Dec 30, 2026 |
 | [LinkedIn Ads](https://startupperks.co/programs/linkedin-ads-first-time-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) | Up to an additional $500 in ad credits | Any country the platform sells ads in | Credit expires one year after it is applied. | Dec 30, 2026 |
 | [Walmart Connect](https://startupperks.co/programs/walmart-connect-new-seller-ad-credit?utm_source=github&utm_medium=ad-credits-list) | $500 in Walmart Connect ad credits | United States | Use the credit within 28 days of your first qualifying ad spend or by January 31, 2027, whichever is sooner.<br>Last day: Jan 31, 2027 | Dec 30, 2026 |
-| [Snapchat Ads](https://startupperks.co/programs/snapchat-ads-first-time-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) | Up to $375 in Snapchat ad credit | Any country the platform sells ads in | The credit expires 30 days after it is applied. | Dec 29, 2026 |
+| [Snapchat Ads](https://startupperks.co/programs/snapchat-ads-first-time-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) | Up to $375 in Snapchat ad credit | Any country the platform sells ads in | The credit expires 30 days after it is applied. | Dec 30, 2026 |
 | [Apple Ads](https://startupperks.co/programs/apple-maps-ads-sign-up-credit?utm_source=github&utm_medium=ad-credits-list) | One-time $150 USD promotional credit | United States, Canada | One-time sign-up credit. Apple states no expiry date; unused credit rolls over for future ads on Maps spend. | Dec 30, 2026 |
 | [Apple Ads](https://startupperks.co/programs/apple-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) | $100 (U.S.) credit | Any country the platform sells ads in | One-time credit. Apple's help page states no expiry date; check the Promo Credit section of the Billing page in Account Settings. | Dec 30, 2026 |
 | [OpenAI](https://startupperks.co/programs/chatgpt-business-monthly-ad-credits?utm_source=github&utm_medium=ad-credits-list) | Up to $50 USD per month in ad credits | United States, United Kingdom, Germany, France | Runs through January 31, 2027, while supplies last. Each monthly credit expires 30 days after it is issued.<br>Last day: Jan 31, 2027 | Dec 30, 2026 |
@@ -77,11 +77,11 @@ LinkedIn publishes no code for the first-time offer. It says coupon codes are "u
 
 ### How much ad credit does Snapchat give first-time advertisers?
 
-Two tiers, both on Snap's offer page: $375 in ad credit when you spend $350 on your first ad, or $75 when you spend $50. The credit comes on top of what you spend, and the spend is counted "excluding taxes". [Snapchat Ads: how to get it](https://startupperks.co/programs/snapchat-ads-first-time-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) (checked Dec 29, 2026).
+Two tiers, both on Snap's offer page: $375 in ad credit when you spend $350 on your first ad, or $75 when you spend $50. The credit comes on top of what you spend, and the spend is counted "excluding taxes". [Snapchat Ads: how to get it](https://startupperks.co/programs/snapchat-ads-first-time-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) (checked Dec 30, 2026).
 
 ### Who qualifies for Snapchat's first-time advertiser credit?
 
-Only first-time advertisers with a new Snapchat Ads account. Snap says the offer "is only open to first-time advertisers" and appears once you create the account. It can be used once per business account, and the credit cannot be split across ad accounts or transferred. [Snapchat Ads: how to get it](https://startupperks.co/programs/snapchat-ads-first-time-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) (checked Dec 29, 2026).
+Only first-time advertisers with a new Snapchat Ads account. Snap says the offer "is only open to first-time advertisers" and appears once you create the account. It can be used once per business account, and the credit cannot be split across ad accounts or transferred. [Snapchat Ads: how to get it](https://startupperks.co/programs/snapchat-ads-first-time-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) (checked Dec 30, 2026).
 
 ### Does Apple Ads give new advertisers a free credit?
 
