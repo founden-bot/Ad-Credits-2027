@@ -1,7 +1,7 @@
 {
  "source": "StartupPerks (https://startupperks.co)",
  "license": "CC BY 4.0",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "offers": [
   {
    "company": "Roku Ads",
@@ -52,7 +52,7 @@
    "conditions": "Only for new Amazon sellers on the Professional selling plan who listed their first buyable product in an eligible marketplace within the last 90 days, who launch their first Sponsored Products campaign within 90 days of that listing and spend within the following 30 days. Other marketplaces use local-currency tiers.",
    "lasts": "Ad credits are valid for 30 days after you receive them.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/amazon-ads-new-seller-credit?utm_source=github&utm_medium=ad-credits-list"
   },
   {
@@ -67,7 +67,7 @@
    "conditions": "Your company page must never have advertised on LinkedIn, the partner integration must be newly linked, you must be a Page Admin or Account Manager who opts in to LinkedIn promotional emails, and you must pay by credit card (invoiced accounts are excluded). One promotional offer per company within 90 days.",
    "lasts": "Credit expires one year after it is applied.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/linkedin-ads-first-time-advertiser-credit?utm_source=github&utm_medium=ad-credits-list"
   },
   {
@@ -99,7 +99,7 @@
    "conditions": "First-time Snapchat advertisers only; the offer appears once you create a new Snapchat Ads account through one of its offer links. For ad accounts that pay by payment card or an alternative payment method, the payment for the spend must have been successfully made to Snap. The credit cannot be split across ad accounts, is not transferable and cannot be combined with another coupon or promotional offer.",
    "lasts": "The credit expires 30 days after it is applied.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/snapchat-ads-first-time-advertiser-credit?utm_source=github&utm_medium=ad-credits-list"
   },
   {
@@ -132,7 +132,7 @@
    "conditions": "You must be a developer and registered account holder on App Store Connect with at least one app available for sale on the App Store in a country or region where Apple Ads runs, and you must link your top-level Apple Ads account to App Store Connect (linking a campaign group instead means the credit is not applied). One-time credit for a new account, under Apple's Promotional Credits Terms and Conditions (effective August 14, 2026). Not for ads on Apple Maps, which have their own sign-up credit.",
    "lasts": "One-time credit. Apple's help page states no expiry date; check the Promo Credit section of the Billing page in Account Settings.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/apple-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list"
   },
   {
@@ -154,21 +154,6 @@
    "ends_on": "2027-01-31",
    "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/chatgpt-business-monthly-ad-credits?utm_source=github&utm_medium=ad-credits-list"
-  },
-  {
-   "company": "ChatGPT Ads",
-   "program": "ChatGPT Ads New Advertiser Credit",
-   "offer": "Spend $500, get $500 in ad credit",
-   "offer_self_funded": null,
-   "who": "Any new customer",
-   "needs_backing": false,
-   "category": "Marketing & Sales",
-   "countries": [],
-   "conditions": "New to ChatGPT ads. The legal entity that advertises and is billed must be based in a country where Ads Manager is open for self-service: 89 countries on December 23, 2026, among them the United States, Canada, the UK, Australia and all of the European Union. The ad account must be in good standing, with a credit card and billing address on file.",
-   "lasts": "Offer ends December 31, 2026. A credit expires 90 days after it is issued unless the offer states otherwise.",
-   "ends_on": "2026-12-31",
-   "checked": "2026-12-23",
-   "url": "https://startupperks.co/programs/chatgpt-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list"
   },
   {
    "company": "FindFiles.net",
@@ -279,7 +264,7 @@
    "conditions": "New advertisers or advertisers that have not bought X ads in the previous 3 months, judged by X handle, with one ad account per handle. You must opt in through X Ads Manager.",
    "lasts": "The coupon must be used within 60 days after it is applied.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-11-23",
    "url": "https://startupperks.co/programs/x-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list"
   }
  ]
