@@ -25,5 +25,5 @@ In the workspace settings on the web, under Benefits: "Under Ads credits, select
 
 ## Can I use it together with the $500 new advertiser credit?
 
-Not on the same ad account at the same time. OpenAI says "you can’t use the standard signup promotion on that account while the Business offer is active." For a first test, the $500 offer is worth more if you plan to spend $500 anyway. [OpenAI: how to get it](https://startupperks.co/programs/chatgpt-business-monthly-ad-credits?utm_source=github&utm_medium=ad-credits-list) (checked Dec 31, 2026).
+No. The same account can have only one of these promotions active. If you have no ads planned after the first $500, the signup credit saves you nothing on that campaign. Check your workspace benefit before choosing. [OpenAI: how to get it](https://startupperks.co/programs/chatgpt-business-monthly-ad-credits?utm_source=github&utm_medium=ad-credits-list) (checked Dec 31, 2026).
 
