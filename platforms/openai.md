@@ -5,7 +5,7 @@ description: "OpenAI: Up to $50 USD per month in ad credits. Who qualifies, how 
 
 # OpenAI credit for new advertisers, 2027
 
-**Checked Dec 31, 2026.**
+**Checked Jan 1, 2027.**
 
 [All ad credits](../README.md)
 
@@ -17,13 +17,13 @@ description: "OpenAI: Up to $50 USD per month in ad credits. Who qualifies, how 
 
 ## How much ad credit does ChatGPT Business include?
 
-Up to $50 a month per workspace, matching what you pay for seats after discounts. "The offer runs through January 31, 2027, while supplies last." OpenAI's example: pay $200 in seat fees for a month and you get $50. [OpenAI: how to get it](https://startupperks.co/programs/chatgpt-business-monthly-ad-credits?utm_source=github&utm_medium=ad-credits-list) (checked Dec 31, 2026).
+Up to $50 a month per workspace, matching what you pay for seats after discounts. "The offer runs through January 31, 2027, while supplies last." OpenAI's example: pay $200 in seat fees for a month and you get $50. [OpenAI: how to get it](https://startupperks.co/programs/chatgpt-business-monthly-ad-credits?utm_source=github&utm_medium=ad-credits-list) (checked Jan 1, 2027).
 
 ## Where do I claim ChatGPT Business ad credits?
 
-In the workspace settings on the web, under Benefits: "Under Ads credits, select Claim ad credits." Pick or create an ad account, review the terms and select Link & claim. Only the workspace owner sees the offer. [OpenAI: how to get it](https://startupperks.co/programs/chatgpt-business-monthly-ad-credits?utm_source=github&utm_medium=ad-credits-list) (checked Dec 31, 2026).
+In the workspace settings on the web, under Benefits: "Under Ads credits, select Claim ad credits." Pick or create an ad account, review the terms and select Link & claim. Only the workspace owner sees the offer. [OpenAI: how to get it](https://startupperks.co/programs/chatgpt-business-monthly-ad-credits?utm_source=github&utm_medium=ad-credits-list) (checked Jan 1, 2027).
 
 ## Can I use it together with the $500 new advertiser credit?
 
-No. The same account can have only one of these promotions active. If you have no ads planned after the first $500, the signup credit saves you nothing on that campaign. Check your workspace benefit before choosing. [OpenAI: how to get it](https://startupperks.co/programs/chatgpt-business-monthly-ad-credits?utm_source=github&utm_medium=ad-credits-list) (checked Dec 31, 2026).
+No. The same account can have only one of these promotions active. If you have no ads planned after the first $500, the signup credit saves you nothing on that campaign. Check your workspace benefit before choosing. [OpenAI: how to get it](https://startupperks.co/programs/chatgpt-business-monthly-ad-credits?utm_source=github&utm_medium=ad-credits-list) (checked Jan 1, 2027).
 

@@ -1,7 +1,7 @@
 {
  "source": "StartupPerks (https://startupperks.co)",
  "license": "CC BY 4.0",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "offers": [
   {
    "company": "Roku Ads",
@@ -17,7 +17,7 @@
    "conditions": "Organizations that have not launched a campaign with Roku Ads Manager on any ad account, with an account in good standing and a valid payment method. Each campaign needs a lifetime budget of at least $500 and a video ad in English. One ad credit can be active at a time, and a code cannot be changed once applied.",
    "lasts": "Each code works once. 30 days to reach the spend, then 30 days to use the credit. No end date stated.",
    "ends_on": null,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "url": "https://startupperks.co/programs/roku-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list"
   },
   {
@@ -52,7 +52,7 @@
    "conditions": "Only for new Amazon sellers on the Professional selling plan who listed their first buyable product in an eligible marketplace within the last 90 days, who launch their first Sponsored Products campaign within 90 days of that listing and spend within the following 30 days. Other marketplaces use local-currency tiers.",
    "lasts": "Ad credits are valid for 30 days after you receive them.",
    "ends_on": null,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "url": "https://startupperks.co/programs/amazon-ads-new-seller-credit?utm_source=github&utm_medium=ad-credits-list"
   },
   {
@@ -67,7 +67,7 @@
    "conditions": "Your company page must never have advertised on LinkedIn, the partner integration must be newly linked, you must be a Page Admin or Account Manager who opts in to LinkedIn promotional emails, and you must pay by credit card (invoiced accounts are excluded). One promotional offer per company within 90 days.",
    "lasts": "Credit expires one year after it is applied.",
    "ends_on": null,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "url": "https://startupperks.co/programs/linkedin-ads-first-time-advertiser-credit?utm_source=github&utm_medium=ad-credits-list"
   },
   {
@@ -84,7 +84,7 @@
    "conditions": "First-time Walmart Marketplace sellers who started selling after February 1, 2026 and have not advertised with Walmart Connect. The Ad Center account must be in good standing, with at least one item scoring 80 or more for Offer Listing Quality and at least one item with fast shipping (3 days or less) or Walmart Fulfillment Services.",
    "lasts": "Use the credit within 28 days of your first qualifying ad spend or by January 31, 2027, whichever is sooner.",
    "ends_on": "2027-01-31",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "url": "https://startupperks.co/programs/walmart-connect-new-seller-ad-credit?utm_source=github&utm_medium=ad-credits-list"
   },
   {
@@ -117,7 +117,7 @@
    "conditions": "Sign up your organization for Apple Business, add a valid credit card as your ads payment method and start an ads on Maps campaign. Agencies and advertisers paying by line of credit are not eligible, and only businesses in the United States and Canada can run ads on Apple Maps. Apple may modify or end the offer at any time.",
    "lasts": "One-time sign-up credit. Apple states no expiry date; unused credit rolls over for future ads on Maps spend.",
    "ends_on": null,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "url": "https://startupperks.co/programs/apple-maps-ads-sign-up-credit?utm_source=github&utm_medium=ad-credits-list"
   },
   {
@@ -132,7 +132,7 @@
    "conditions": "You must be a developer and registered account holder on App Store Connect with at least one app available for sale on the App Store in a country or region where Apple Ads runs, and you must link your top-level Apple Ads account to App Store Connect (linking a campaign group instead means the credit is not applied). One-time credit for a new account, under Apple's Promotional Credits Terms and Conditions (effective August 14, 2026). Not for ads on Apple Maps, which have their own sign-up credit.",
    "lasts": "One-time credit. Apple's help page states no expiry date; check the Promo Credit section of the Billing page in Account Settings.",
    "ends_on": null,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "url": "https://startupperks.co/programs/apple-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list"
   },
   {
@@ -152,7 +152,7 @@
    "conditions": "New and existing paid ChatGPT Business workspaces with a billing address in the United States, the United Kingdom, Germany or France. Only the workspace owner can claim. One ad account per workspace, and an ad account with an active sign-up promotion cannot be linked until that promotion ends.",
    "lasts": "Runs through January 31, 2027, while supplies last. Each monthly credit expires 30 days after it is issued.",
    "ends_on": "2027-01-31",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "url": "https://startupperks.co/programs/chatgpt-business-monthly-ad-credits?utm_source=github&utm_medium=ad-credits-list"
   },
   {
@@ -279,7 +279,7 @@
    "conditions": "New advertisers or advertisers that have not bought X ads in the previous 3 months, judged by X handle, with one ad account per handle. You must opt in through X Ads Manager.",
    "lasts": "The coupon must be used within 60 days after it is applied.",
    "ends_on": null,
-   "checked": "2026-11-23",
+   "checked": "2027-01-01",
    "url": "https://startupperks.co/programs/x-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list"
   }
  ]
