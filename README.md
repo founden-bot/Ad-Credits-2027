@@ -18,7 +18,7 @@ By platform: [Roku Ads](platforms/roku-ads.md), [Amazon Ads](platforms/amazon-ad
 | [Amazon Ads](https://startupperks.co/programs/amazon-ads-new-seller-credit?utm_source=github&utm_medium=ad-credits-list) | $50, $200, or $1,000 in Ad Credits depending on spend | United States, Canada, United Kingdom, Germany and 15 more | Ad credits are valid for 30 days after you receive them. | Jan 1, 2027 |
 | [LinkedIn Ads](https://startupperks.co/programs/linkedin-ads-first-time-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) | Up to an additional $500 in ad credits | Any country the platform sells ads in | Credit expires one year after it is applied. | Jan 1, 2027 |
 | [Walmart Connect](https://startupperks.co/programs/walmart-connect-new-seller-ad-credit?utm_source=github&utm_medium=ad-credits-list) | $500 in Walmart Connect ad credits | United States | Use the credit within 28 days of your first qualifying ad spend or by January 31, 2027, whichever is sooner.<br>Last day: Jan 31, 2027 | Jan 1, 2027 |
-| [Snapchat Ads](https://startupperks.co/programs/snapchat-ads-first-time-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) | Up to $375 in Snapchat ad credit | Any country the platform sells ads in | The credit expires 30 days after it is applied. | Dec 31, 2026 |
+| [Snapchat Ads](https://startupperks.co/programs/snapchat-ads-first-time-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) | Up to $375 in Snapchat ad credit | Any country the platform sells ads in | The credit expires 30 days after it is applied. | Jan 2, 2027 |
 | [Apple Ads](https://startupperks.co/programs/apple-maps-ads-sign-up-credit?utm_source=github&utm_medium=ad-credits-list) | One-time $150 USD promotional credit | United States, Canada | One-time sign-up credit. Apple states no expiry date; unused credit rolls over for future ads on Maps spend. | Jan 1, 2027 |
 | [Apple Ads](https://startupperks.co/programs/apple-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) | $100 (U.S.) credit | Any country the platform sells ads in | One-time credit. Apple's help page states no expiry date; check the Promo Credit section of the Billing page in Account Settings. | Jan 1, 2027 |
 | [OpenAI](https://startupperks.co/programs/chatgpt-business-monthly-ad-credits?utm_source=github&utm_medium=ad-credits-list) | Up to $50 USD per month in ad credits | United States, United Kingdom, Germany, France | Runs through January 31, 2027, while supplies last. Each monthly credit expires 30 days after it is issued.<br>Last day: Jan 31, 2027 | Jan 1, 2027 |
@@ -26,7 +26,7 @@ By platform: [Roku Ads](platforms/roku-ads.md), [Amazon Ads](platforms/amazon-ad
 | [FindFiles.net](https://startupperks.co/programs/findfiles-net-free-advertising-pilot?utm_source=github&utm_medium=ad-credits-list) | 1 free week of search ads | Any country the platform sells ads in | 1 week (Monday to Sunday, Berlin time) during the free pilot. | Dec 31, 2026 |
 | [Google Ads](https://startupperks.co/programs/google-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) | Spend $500, get $500 in ad credit (up to $1,500 on larger tiers) | United States | The credit typically expires 60 days after it is applied. | Dec 29, 2026 |
 | [Microsoft Advertising](https://startupperks.co/programs/microsoft-advertising-new-customer-credit?utm_source=github&utm_medium=ad-credits-list) | Spend $250, get $500 in ad credit | United States | Offer expires June 30, 2027. Credit expires 90 days after it is awarded.<br>Last day: Jun 30, 2027 | Dec 29, 2026 |
-| [Reddit Ads](https://startupperks.co/programs/reddit-ads-credit-offer?utm_source=github&utm_medium=ad-credits-list) | $1,000 in ad credit when you spend $1,000 | Any country the platform sells ads in | The expiry date is shown on your ads account's billing page. | Jan 1, 2027 |
+| [Reddit Ads](https://startupperks.co/programs/reddit-ads-credit-offer?utm_source=github&utm_medium=ad-credits-list) | $1,000 in ad credit when you spend $1,000 | Any country the platform sells ads in | The expiry date is shown on your ads account's billing page. | Dec 24, 2026 |
 | [Taboola](https://startupperks.co/programs/taboola-realize-ad-credit?utm_source=github&utm_medium=ad-credits-list) | Ad credit after your first 30 days of spend | Any country the platform sells ads in | The New Year offer runs from December 28, 2026 until March 31, 2027.<br>Last day: Mar 31, 2027 | Dec 29, 2026 |
 | [TikTok Ads](https://startupperks.co/programs/tiktok-ads-new-advertiser-coupon?utm_source=github&utm_medium=ad-credits-list) | Ad credit or a discount for new advertisers | Any country the platform sells ads in | Each reward expires on the date shown in Coupon Progress; ladder credit is issued after the earning window closes. | Dec 29, 2026 |
 | [X Ads](https://startupperks.co/programs/x-ads-new-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) | Get your spend matched in ad credit! | United States, Japan | The coupon must be used within 60 days after it is applied. | Jan 1, 2027 |
@@ -78,11 +78,11 @@ LinkedIn publishes no code for the first-time offer. It says coupon codes are "u
 
 ### How much ad credit does Snapchat give first-time advertisers?
 
-Two tiers, both on Snap's offer page: $375 in ad credit when you spend $350 on your first ad, or $75 when you spend $50. The credit comes on top of what you spend, and the spend is counted "excluding taxes". [Snapchat Ads: how to get it](https://startupperks.co/programs/snapchat-ads-first-time-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) (checked Dec 31, 2026).
+Two tiers, both on Snap's offer page: $375 in ad credit when you spend $350 on your first ad, or $75 when you spend $50. The credit comes on top of what you spend, and the spend is counted "excluding taxes". [Snapchat Ads: how to get it](https://startupperks.co/programs/snapchat-ads-first-time-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) (checked Jan 2, 2027).
 
 ### Who qualifies for Snapchat's first-time advertiser credit?
 
-Only first-time advertisers with a new Snapchat Ads account. Snap says the offer "is only open to first-time advertisers" and appears once you create the account. It can be used once per business account, and the credit cannot be split across ad accounts or transferred. [Snapchat Ads: how to get it](https://startupperks.co/programs/snapchat-ads-first-time-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) (checked Dec 31, 2026).
+Only first-time advertisers with a new Snapchat Ads account. Snap says the offer "is only open to first-time advertisers" and appears once you create the account. It can be used once per business account, and the credit cannot be split across ad accounts or transferred. [Snapchat Ads: how to get it](https://startupperks.co/programs/snapchat-ads-first-time-advertiser-credit?utm_source=github&utm_medium=ad-credits-list) (checked Jan 2, 2027).
 
 ### Does Apple Ads give new advertisers a free credit?
 
@@ -126,11 +126,11 @@ New Microsoft Advertising customers in the United States only. A new customer is
 
 ### How much ad credit does Reddit give for spending?
 
-Reddit’s public banners can vary. Check the match you actually see before claiming. Examples include "Get $500 in Ad Credit when you spend $500\*!", the same at $1,500 and at $3,000. The separate offer on this page has its own threshold. [Reddit Ads: how to get it](https://startupperks.co/programs/reddit-ads-credit-offer?utm_source=github&utm_medium=ad-credits-list) (checked Jan 1, 2027).
+Reddit’s public banners can vary. Check the match you actually see before claiming. Examples include "Get $500 in Ad Credit when you spend $500\*!", the same at $1,500 and at $3,000. The separate offer on this page has its own threshold. [Reddit Ads: how to get it](https://startupperks.co/programs/reddit-ads-credit-offer?utm_source=github&utm_medium=ad-credits-list) (checked Dec 24, 2026).
 
 ### Is there a Reddit Ads promo code or coupon?
 
-The StartupPerks registration link includes a code. For other offers, Reddit says you can claim ad credits "via marketing campaigns, in-product banners, or the promo input field on the billing page", and you may not see a promo if you are not the type of advertiser it is directed toward. Capitalization must match. [Reddit Ads: how to get it](https://startupperks.co/programs/reddit-ads-credit-offer?utm_source=github&utm_medium=ad-credits-list) (checked Jan 1, 2027).
+The StartupPerks registration link includes a code. For other offers, Reddit says you can claim ad credits "via marketing campaigns, in-product banners, or the promo input field on the billing page", and you may not see a promo if you are not the type of advertiser it is directed toward. Capitalization must match. [Reddit Ads: how to get it](https://startupperks.co/programs/reddit-ads-credit-offer?utm_source=github&utm_medium=ad-credits-list) (checked Dec 24, 2026).
 
 ### How much ad credit does TikTok give new advertisers?
 
